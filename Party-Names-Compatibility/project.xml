@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<PreviewIconFile>preview_icon.png</PreviewIconFile>
+	<ItemDescriptionShort>Keep party names for base-game heroes only.</ItemDescriptionShort>
+	<ModDataPath/>
+	<Title>Party Names Compatibility</Title>
+	<Language>english</Language>
+	<UpdateDetails/>
+	<Visibility>private</Visibility>
+	<UploadMode>direct_upload</UploadMode>
+	<VersionMajor>1</VersionMajor>
+	<VersionMinor>1</VersionMinor>
+	<TargetBuild>0</TargetBuild>
+	<Tags>
+		<Tags>Other</Tags>
+	</Tags>
+	<ItemDescription>Removes all official party-name combinations requiring DLC hero classes. Preserves party names for the 15 base-game classes.</ItemDescription>
+	<PublishedFileId/>
+</project>
