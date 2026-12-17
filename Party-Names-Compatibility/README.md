@@ -21,7 +21,7 @@
 
 ## 安装与回滚
 
-将 `Party-Names-Compatibility/` 放入游戏的 `mods/` 目录，或通过 `dd-mod-workspace` 仓库的 `install-mods.sh` 安装。在模组管理器中扫描并启用 `Party_Names_Compatibility`。如果同时启用其他修改同一张队伍名称表的模组，需要检查覆盖优先级。
+退出游戏后，将整个 `Party-Names-Compatibility/` 目录复制到游戏的 `mods/` 目录下。随后在模组管理器中扫描并启用 `Party_Names_Compatibility`。如果同时启用其他修改同一张队伍名称表的模组，需要检查覆盖优先级。
 
 停用本补丁即恢复官方队伍名称表。启用任意 DLC 后也可继续使用；如果想显示 DLC 职业组合的队伍称号，再停用本补丁。
 
